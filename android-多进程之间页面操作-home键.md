@@ -1,0 +1,3 @@
+1 使用广播方式 收到广播后可执行其他操作
+2 home键特殊处理onUserLeaveHint+intent.setFlags(FLAG_ACTIVITY_NO_USER_ACTION);可保证home键唯一监听
+3 可使用记录activity方式，执行记录功能，然后依次关闭
